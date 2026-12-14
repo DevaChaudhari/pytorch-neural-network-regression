@@ -2,6 +2,12 @@
 
 Hands-on practice building and training neural networks in PyTorch, from a single linear layer up to a 6-layer deep network fitting non-linear data. Each experiment uses a real or synthetic dataset, a target validation loss, and tuning of architecture and hyperparameters to reach it.
 
+## Architecture
+
+![Neural Network Regression with PyTorch architecture](docs/architecture.png)
+
+From a single linear layer to a six-layer network, all trained through one reusable training class.
+
 ## Skills practised
 
 - **PyTorch fundamentals**: tensors, `nn.Linear`, `nn.Sequential`, activation functions (Tanh), `MSELoss`, SGD optimizer
